@@ -52,7 +52,7 @@ The project starts with a demo memory store when `MONGODB_URI` is not set. The s
 
 ### Repository
 
-GitHub repository: **[paste the repository URL here after upload]**
+GitHub repository: [https://github.com/Kerolos-eng/lab9-course-management-api](https://github.com/Kerolos-eng/lab9-course-management-api)
 
 ### How to run
 
